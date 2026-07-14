@@ -2,6 +2,10 @@
 
 An Augmented Reality treasure hunting game where players use their mobile device camera to discover and collect virtual treasures in the real world.
 
+<img width="2752" height="1536" alt="THAR" src="https://github.com/user-attachments/assets/7b18dfaf-2a83-4646-a2f7-d6c20b2082ad" />
+
+
+
 ## Demo Video
 
 
